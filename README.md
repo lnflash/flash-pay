@@ -1,5 +1,12 @@
 # Flash Pay
 
+> **This repository is archived.** Flash Pay now lives in
+> [lnflash/flash](https://github.com/lnflash/flash) under
+> [`apps/pay`](https://github.com/lnflash/flash/tree/main/apps/pay), moved at
+> commit `00dfc44` (lnflash/flash#590). The `lnflash/flash-pay` image is built
+> there by `.github/workflows/pay.yml`. Open issues and pull requests in
+> lnflash/flash. This repository is kept for its history only.
+
 ## What is it for?
 
 This repo is a web application that can be used to send tips or payments to users.
